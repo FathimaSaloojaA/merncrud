@@ -40,6 +40,11 @@ function Edit() {
     fetchUser();
   }, [navigate]);
 
+  const BASE_URL =
+  import.meta.env.MODE === "development"
+    ? "http://localhost:5000"
+    : import.meta.env.VITE_API_URL.replace("/api", "");
+
   // Validation
   const validate = () => {
     const newErrors = {};
@@ -126,7 +131,7 @@ function Edit() {
               src={
                 preview
                   ? preview
-                  : `http://localhost:5000/uploads/${existingImage}`
+                  :  `${BASE_URL}/uploads/${existingImage}`
               }
               alt="profile"
               className="w-28 h-28 rounded-full mx-auto object-cover border-4 border-emerald-300 shadow-lg"
