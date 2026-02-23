@@ -59,7 +59,10 @@ function Home() {
       </div>
     );
   }
-
+const BASE_URL =
+  import.meta.env.MODE === "development"
+    ? "http://localhost:5000"
+    : "https://merncrudbackend-cec7.onrender.com";
   return (
     <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-emerald-100 via-teal-100 to-cyan-100 p-6">
       
@@ -73,7 +76,7 @@ function Home() {
         {user?.profileImage && (
           <motion.img
             whileHover={{ scale: 1.05 }}
-            src={`http://localhost:5000/uploads/${user.profileImage}`}
+            src={`${BASE_URL}/uploads/${user.profileImage}`}
             alt="profile"
             className="w-32 h-32 rounded-full mx-auto mb-4 object-cover border-4 border-emerald-300 shadow-lg"
           />
