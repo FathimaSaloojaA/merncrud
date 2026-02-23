@@ -105,7 +105,7 @@ function Signup() {
           Create Account
         </h2>
 
-        {/* Name */}
+        
         <InputField
           icon={<User size={18} />}
           name="name"
@@ -116,7 +116,7 @@ function Signup() {
           error={errors.name}
         />
 
-        {/* Email */}
+        
         <InputField
           icon={<Mail size={18} />}
           name="email"
@@ -127,7 +127,7 @@ function Signup() {
           error={errors.email}
         />
 
-        {/* Password */}
+    
         <div>
           <div className="relative">
             <Lock
@@ -160,7 +160,7 @@ function Signup() {
           )}
         </div>
 
-        {/* Profile Image */}
+        
         <div>
           <label className="flex items-center gap-2 cursor-pointer px-4 py-3 rounded-xl bg-white/70 border border-emerald-200 hover:bg-white transition">
             <ImagePlus size={18} className="text-emerald-500" />
@@ -183,7 +183,7 @@ function Signup() {
           )}
         </div>
 
-        {/* Button */}
+        
         <motion.button
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
@@ -207,7 +207,6 @@ function Signup() {
   );
 }
 
-/* Reusable Input Component */
 function InputField({
   icon,
   name,

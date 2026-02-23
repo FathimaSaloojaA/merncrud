@@ -72,7 +72,7 @@ const BASE_URL =
         transition={{ duration: 0.6 }}
         className="w-full max-w-md backdrop-blur-xl bg-white/40 border border-white/30 shadow-2xl rounded-3xl p-8 text-center relative"
       >
-        {/* Profile Image */}
+    
         {user?.profileImage && (
           <motion.img
             whileHover={{ scale: 1.05 }}
@@ -82,13 +82,13 @@ const BASE_URL =
           />
         )}
 
-        {/* Name & Email */}
+        
         <h2 className="text-2xl font-bold text-gray-800">
           {user?.name}
         </h2>
         <p className="text-gray-600 mb-6">{user?.email}</p>
 
-        {/* Buttons */}
+        
         <div className="flex justify-center gap-4 flex-wrap">
           
           <motion.button
@@ -123,7 +123,7 @@ const BASE_URL =
         </div>
       </motion.div>
 
-      {/* Delete Confirmation Modal */}
+      
       <AnimatePresence>
         {showDeleteConfirm && (
           <ConfirmationModal
@@ -138,7 +138,7 @@ const BASE_URL =
         )}
       </AnimatePresence>
 
-      {/* Logout Confirmation Modal */}
+     
       <AnimatePresence>
         {showLogoutConfirm && (
           <ConfirmationModal
@@ -157,7 +157,7 @@ const BASE_URL =
   );
 }
 
-/* Reusable Confirmation Modal */
+
 function ConfirmationModal({
   title,
   message,

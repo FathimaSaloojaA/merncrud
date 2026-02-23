@@ -17,7 +17,7 @@ function Login() {
   const [showPassword, setShowPassword] = useState(false);
   const [loading, setLoading] = useState(false);
 
-  // Validation
+  
   const validate = () => {
     const newErrors = {};
 
@@ -79,7 +79,7 @@ function Login() {
           Welcome Back
         </h2>
 
-        {/* Email */}
+        
         <InputField
           icon={<Mail size={18} />}
           name="email"
@@ -90,7 +90,7 @@ function Login() {
           error={errors.email}
         />
 
-        {/* Password */}
+        
         <div>
           <div className="relative">
             <Lock
@@ -123,7 +123,7 @@ function Login() {
           )}
         </div>
 
-        {/* Button */}
+       
         <motion.button
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
@@ -147,7 +147,7 @@ function Login() {
   );
 }
 
-/* Reusable Input Component */
+
 function InputField({
   icon,
   name,

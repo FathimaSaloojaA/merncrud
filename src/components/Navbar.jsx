@@ -44,12 +44,12 @@ function Navbar() {
         transition={{ duration: 0.5 }}
         className="sticky top-0 z-50 backdrop-blur-xl bg-white/30 border-b border-emerald-200 shadow-lg"
       >
-        {/* Mint Gradient Top Border */}
+       
         <div className="h-1 bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-400"></div>
 
         <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
           
-          {/* Logo */}
+          
           <motion.h1
             whileHover={{ scale: 1.05 }}
             className="text-2xl font-bold bg-gradient-to-r from-emerald-600 to-teal-500 bg-clip-text text-transparent cursor-pointer"
@@ -58,7 +58,7 @@ function Navbar() {
             MintAuth
           </motion.h1>
 
-          {/* Desktop Menu */}
+          
           {isLoggedIn && (
             <div className="hidden md:flex items-center space-x-8 text-slate-700 font-medium">
               <NavItem to="/home" icon={<Home size={18} />} label="Home" />
@@ -76,7 +76,7 @@ function Navbar() {
             </div>
           )}
 
-          {/* Mobile Menu Button */}
+          
           {isLoggedIn && (
             <button
               onClick={() => setIsOpen(!isOpen)}
@@ -87,7 +87,7 @@ function Navbar() {
           )}
         </div>
 
-        {/* Mobile Dropdown */}
+        
         <AnimatePresence>
           {isOpen && (
             <motion.div
@@ -112,7 +112,7 @@ function Navbar() {
         </AnimatePresence>
       </motion.nav>
 
-      {/* Logout Confirmation Modal */}
+      
       <AnimatePresence>
         {showLogoutConfirm && (
           <motion.div
@@ -162,7 +162,7 @@ function Navbar() {
   );
 }
 
-/* Reusable Nav Item */
+
 function NavItem({ to, icon, label }) {
   return (
     <Link

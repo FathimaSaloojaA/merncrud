@@ -19,7 +19,6 @@ function Edit() {
   const [errors, setErrors] = useState({});
   const [loading, setLoading] = useState(false);
 
-  // Fetch current user
   useEffect(() => {
     const fetchUser = async () => {
       try {
@@ -45,7 +44,6 @@ function Edit() {
     ? "http://localhost:5000"
     : import.meta.env.VITE_API_URL.replace("/api", "");
 
-  // Validation
   const validate = () => {
     const newErrors = {};
 
@@ -123,7 +121,7 @@ function Edit() {
           Edit Profile
         </h2>
 
-        {/* Current / Preview Image */}
+        
         <div className="relative">
           {(preview || existingImage) && (
             <motion.img
@@ -139,7 +137,7 @@ function Edit() {
           )}
         </div>
 
-        {/* Name */}
+        
         <div>
           <div className="relative">
             <User size={18} className="absolute left-3 top-3 text-emerald-500" />
@@ -158,7 +156,7 @@ function Edit() {
           )}
         </div>
 
-        {/* Email */}
+       
         <div>
           <div className="relative">
             <Mail size={18} className="absolute left-3 top-3 text-emerald-500" />
@@ -177,7 +175,7 @@ function Edit() {
           )}
         </div>
 
-        {/* Upload New Image */}
+        
         <label className="flex items-center justify-center gap-2 cursor-pointer px-4 py-3 rounded-xl bg-white/70 border border-emerald-200 hover:bg-white transition">
           <ImagePlus size={18} className="text-emerald-500" />
           <span className="text-sm text-gray-700">
@@ -191,7 +189,7 @@ function Edit() {
           />
         </label>
 
-        {/* Update Button */}
+        
         <motion.button
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
